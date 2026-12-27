@@ -1,0 +1,29 @@
+# Rust и Cargo. Cargo.lock приложения хранится в Git.
+target/
+**/*.rs.bk
+*.pdb
+*.profraw
+*.profdata
+
+# Готовые сборки и установщики Inno Setup
+/dist/
+/Output/
+/installer/Output/
+
+# Локальные настройки и секреты
+.env
+.env.*
+!.env.example
+!.env.*.example
+
+# Журналы и дампы сбоев
+*.log
+*.dmp
+
+# Windows и локальное состояние редакторов
+Thumbs.db
+Desktop.ini
+.vs/
+.idea/
+*.user
+*.suo
