@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="422" viewBox="0 0 1000 422" role="img" aria-labelledby="title desc">
+  <title id="title">Пересчёт цены при наведении в Steam</title>
+  <desc id="desc">Демонстрация на условных курсах. При скидке 25 процентов цена снижается с 20 000 до 15 000 тенге. Экономия составляет 1 000 рублей или 10 долларов.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".6">
+      <stop stop-color="#213e57"/><stop offset="1" stop-color="#101c2a"/>
+    </linearGradient>
+    <linearGradient id="item"><stop stop-color="#36566e"/><stop offset="1" stop-color="#233b50"/></linearGradient>
+  </defs>
+  <rect width="1000" height="422" fill="url(#bg)" rx="22"/>
+  <g font-family="Segoe UI, Arial, sans-serif" fill="#ecf6ff">
+    <g transform="translate(56 84)">
+      <text fill="#94d9ff" font-size="16" font-weight="600" letter-spacing="3">ЦЕНА В STEAM</text>
+      <text y="53" font-size="39" font-weight="600">Наведите на цену</text>
+      <rect y="94" width="506" height="112" rx="8" fill="url(#item)"/>
+      <text x="22" y="144" font-size="20" font-weight="600">Издание</text>
+      <text x="22" y="170" font-size="18" fill="#bcd1de">Стандартное</text>
+      <rect x="216" y="114" width="103" height="72" fill="#4c6b22"/>
+      <text x="229" y="160" font-weight="600" font-size="30" fill="#beee11">-25%</text>
+      <rect x="319" y="114" width="167" height="72" fill="#111f2a"/>
+      <text x="466" y="140" font-size="19" text-anchor="end" fill="#a2afbb" text-decoration="line-through">20 000 ₸</text>
+      <text x="466" y="172" text-anchor="end" font-size="27" fill="#beee11">15 000 ₸</text>
+      <path d="M451 161l2 36 9-9 7 15 7-4-7-14 14-1z" fill="#fff" stroke="#0a111c" stroke-width="2.5" stroke-linejoin="round"/>
+      <text y="263" font-size="19" fill="#b8d2e7">Появится подсказка с пересчётом</text>
+      <text y="291" font-size="19" fill="#b8d2e7">в две другие валюты.</text>
+    </g>
+    <path d="M556 267h30l-7-7m7 7-7 7" fill="none" stroke="#79caff" stroke-width="2.5" stroke-linecap="round"/>
+    <g transform="translate(612 24)">
+      <rect width="332" height="374" rx="18" fill="#111c29" stroke="#3b5870"/>
+      <g transform="translate(26 39)" font-size="20">
+        <g fill="#79d0ff" font-size="23" font-weight="600">
+          <text>До скидки</text><text x="280" text-anchor="end">20 000,00 ₸</text>
+          <text y="104">Со скидкой</text><text x="280" y="104" text-anchor="end">15 000,00 ₸</text>
+          <text y="208">Экономия</text><text x="280" y="208" text-anchor="end">5 000,00 ₸</text>
+        </g>
+        <text y="33">RUB　4 000,00 ₽</text><text y="61">USD　$40.00</text>
+        <text y="137">RUB　3 000,00 ₽</text><text y="165">USD　$30.00</text>
+        <text y="241">RUB　1 000,00 ₽</text><text y="269">USD　$10.00</text>
+        <text y="311" font-size="16" fill="#ffc36d">Контрольные курсы</text>
+      </g>
+    </g>
+  </g>
+</svg>

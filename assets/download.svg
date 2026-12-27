@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="338" height="60" viewBox="0 0 338 60">
+  <rect x="1" y="1" width="336" height="58" rx="12" fill="#70ceff" stroke="#42a7de"/>
+  <g fill="none" stroke="#0b2740" stroke-linecap="round" stroke-linejoin="round" stroke-width="2.4">
+    <path d="M38 17v18m-8-8 8 8 8-8M26 37v6h24v-6"/>
+  </g>
+  <text x="187" y="37" text-anchor="middle" fill="#0b2740" font-family="Segoe UI,Arial,sans-serif" font-weight="600" font-size="21">Скачать PriceLens</text>
+</svg>

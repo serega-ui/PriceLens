@@ -628,12 +628,17 @@ fn caption_taskbar_and_about_use_the_executable_icon_at_monitor_scale() {
         for dpi in [96, 120, 144, 168, 192, 96] {
             placement::MODEL_DPI.set(Some(dpi));
             SendMessageW(window, WM_MOVE, 0, 0);
+            assert_eq!(layout::dpi(window), dpi as u32);
+            // At 200% a short desktop may not fit the minimum 360 × 400 DIP client.
+            let mut client = std::mem::zeroed();
+            assert_ne!(GetClientRect(window, &mut client), 0);
+            let scale = dpi.min(client.right * 96 / 360).min(client.bottom * 96 / 400);
             for (kind, size) in [(ICON_BIG, 32), (ICON_SMALL, 16)] {
                 let icon = SendMessageW(window, WM_GETICON, kind as usize, 0) as HICON;
-                assert_eq!(resource_and_size(icon), (1, size * dpi / 96));
+                assert_eq!(resource_and_size(icon), (1, (size * scale + 48) / 96));
             }
             let about = SendDlgItemMessageW(window, ROTOR, STM_GETICON, 0, 0) as HICON;
-            assert_eq!(resource_and_size(about), (1, dpi));
+            assert_eq!(resource_and_size(about), (1, scale));
         }
         placement::MODEL_DPI.set(None);
         DestroyWindow(window);
